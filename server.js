@@ -28,7 +28,6 @@ async function callClaude(systemPrompt, userPrompt, useWebSearch = true) {
         headers: {
             'Content-Type': 'application/json',
             'x-api-key': ANTHROPIC_API_KEY,
-            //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
             'anthropic-version': '2024-01-01',
         },
         body: JSON.stringify(body),
@@ -373,7 +372,7 @@ app.listen(PORT, () => {
     console.log(`\n🚀 StockIntel API Server running on http://localhost:${PORT}`);
     if (!ANTHROPIC_API_KEY) {
         console.warn('⚠️  ANTHROPIC_API_KEY not set. AI features will not work.');
-        console.warn('   Set it with: $env:ANTHROPIC_API_KEY="sk-ant-..."');
+        console.warn('   Set it with: $env:ANTHROPIC_API_KEY="your-api-key"');
     } else {
         console.log('✅ Anthropic API key detected');
     }

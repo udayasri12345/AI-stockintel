@@ -2,12 +2,12 @@ import { initializeApp } from 'firebase/app';
 import { getAuth } from 'firebase/auth';
 
 const firebaseConfig = {
-    apiKey: "AIzaSyB1bC7FhGE9EnJH8o_5n9pb0Lfxj1hG7J8",
-    authDomain: "stockintel-ai-a4fb2.firebaseapp.com",
-    projectId: "stockintel-ai-a4fb2",
-    storageBucket: "stockintel-ai-a4fb2.firebasestorage.app",
-    messagingSenderId: "72669129958",
-    appId: "1:72669129958:web:c4659ef32d0639631c5f27"
+    apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+    authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+    projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+    storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+    messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+    appId: import.meta.env.VITE_FIREBASE_APP_ID
 };
 
 const app = initializeApp(firebaseConfig);
